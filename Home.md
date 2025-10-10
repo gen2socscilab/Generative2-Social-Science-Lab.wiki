@@ -1,4 +1,4 @@
-Welcome to the Generative2-Social-Science-Lab wiki!
+Welcome to the Generative²-Social-Science-Lab wiki!
 
 The Generative² Social Science Lab is a new collaborative research forum based at Nuffield College, University of Oxford. Our aim is to critically engage with the emerging and ever-expanding applications of Generative AI that are reshaping social science research. Our group cuts across methodological and disciplinary boundaries, and is open to everyone interested in joining this conversation. 
  
