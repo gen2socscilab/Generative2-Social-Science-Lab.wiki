@@ -13,3 +13,17 @@ If you are interested in joining, please fill out [this form](https://docs.googl
 Lab sessions 
 Location: Nuffield College, Conference Room, Staircase L, first floor  
 Time: Wednesdays, 11:00 – 12:30  
+
+<head></head>
+Date | Topic
+-- | --
+15th October | Introduction session: What is Generative AI and why should we care?  Introduction to Generative AI for researchers https://www.lse.ac.uk/DSI/AI/AI-Research/Introduction-to-Generative-AI-for-researchers  Silicon Samples: When AI Replaces Human Subjects in Social Science https://buraksonmez.substack.com/p/silicon-samples-when-ai-replaces?r=6m3jjb&utm_campaign=post&utm_medium=web&triedRedirect=true
+22nd October | LLMs for prediction and life course research - Discussion  Reading:  Verhagen et al., The Book of Life Approach https://arxiv.org/pdf/2507.03027
+29th October | LLMs for prediction and life course research - Tutorial   https://github.com/MarkDVerhagen/BooksOfLifeToolkit
+5th November | LLMs for annotation and classification - Discussion   Readings: Angelopoulos et al., Prediction-Powered Inference https://arxiv.org/abs/2301.09633 Egami et al., Using Large Language Model Annotations for the Social Sciences https://naokiegami.com/paper/dsl_ss.pdf
+12th November | LLMs for annotation and classification - Tutorial   http://naokiegami.com/dsl/
+19th November | LLMs for Causal Inference with Texts (and other complex treatments) Reading: Imai & Nakamura, Causal Representation Learning with GenAI https://arxiv.org/abs/2410.00903
+26th November | LLMs for Causal Inference with Text – Tutorial  https://arxiv.org/pdf/2507.03897 https://gpi-pack.github.io/
+3rd December | Research prototype workshop (Further information coming)
+
+
