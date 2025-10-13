@@ -9,3 +9,7 @@ To start the conversation, we have curated a list of topics for Michaelmas term.
 We hope this group will be in itself generative: of new collaborations, experimentation, and discoveries (hence the “lab”). At the end of the term, we will organise a one-day workshop to prototype research projects with the participants (date TBD) 
  
 If you are interested in joining, please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfKmZi-lcuSLvSj9mygevFaSicj02eAVyPRuqcvFX0b5xIQ7g/viewform?usp=header) or contact one of the organisers ([pablo.geraldo@nuffield.ox.ac.uk](mailto:pablo.geraldo@nuffield.ox.ac.uk) or [anica.waldendorf@nuffield.ox.ac.uk](mailto:anica.waldendorf@nuffield.ox.ac.uk)) to be added to the mailing list.
+
+Lab sessions 
+Location: Nuffield College, Conference Room, Staircase L, first floor  
+Time: Wednesdays, 11:00 – 12:30  
