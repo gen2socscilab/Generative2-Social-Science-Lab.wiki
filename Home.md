@@ -22,7 +22,7 @@ Time: Wednesdays, 11:00 – 12:30
 | 5th November | **LLMs for annotation and classification - Discussion** <br><br> Angelopoulos et al., [*Prediction-Powered Inference*](https://arxiv.org/abs/2301.09633) <br> Egami et al., [*Using Large Language Model Annotations for the Social Sciences*](https://naokiegami.com/paper/dsl_ss.pdf) |
 | 12th November | **LLMs for annotation and classification - Tutorial**  <br><br> [http://naokiegami.com/dsl/](http://naokiegami.com/dsl/) |
 | 19th November | **LLMs for Causal Inference with Texts (and other complex treatments)** <br><br> Imai & Nakamura, [*Causal Representation Learning with GenAI*](https://arxiv.org/abs/2410.00903) |
-| 26th November | **LLMs for Causal Inference with Text – Tutorial** <br><br> [https://arxiv.org/pdf/2507.03897 https://gpi-pack.github.io/](https://arxiv.org/pdf/2507.03897 https://gpi-pack.github.io/) |
+| 26th November | **LLMs for Causal Inference with Text – Tutorial** <br><br> [https://arxiv.org/pdf/2507.03897](https://arxiv.org/pdf/2507.03897) [https://gpi-pack.github.io/](https://gpi-pack.github.io/) |
 | 3rd December | Research prototype workshop (Further information coming) |
 
 
