@@ -6,4 +6,4 @@ We organise around a few simple premises. While AI models are ["redefining the s
 
 If you are interested in joining, please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfKmZi-lcuSLvSj9mygevFaSicj02eAVyPRuqcvFX0b5xIQ7g/viewform?usp=header) or contact one of the organisers ([pablo.geraldo@nuffield.ox.ac.uk](mailto:pablo.geraldo@nuffield.ox.ac.uk) or [anica.waldendorf@nuffield.ox.ac.uk](mailto:anica.waldendorf@nuffield.ox.ac.uk)) to be added to the mailing list.
 
-You can find the schedule for each term on the corresponding page.
+You can check out the schedule for Trinity Term [here](https://github.com/gen2socscilab/Generative2-Social-Science-Lab/wiki/Trinity-Term-2026).
